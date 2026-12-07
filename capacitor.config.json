@@ -1,0 +1,6 @@
+{
+  "appId": "com.mergifystudios.pocketrescue",
+  "appName": "Pocket Rescue",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
