@@ -293,10 +293,10 @@ textarea{width:100%;padding:14px;border-radius:12px;background:var(--s2);border:
 
     <div class="sec-t">Free and Pro</div>
     <div class="card" style="cursor:default">
-      <span class="ct">Free — everything that saves</span>
-      <span class="cd">Every emergency guide and first aid topic in full — all 13 situations, every step — plus the compression metronome, the scenario trainer and the cert mini-log. Free forever. Help in an emergency is never behind a paywall.</span>
-      <span class="ct" style="margin-top:16px">Pro — $0.99, one time</span>
-      <span class="cd">Two convenience extras: your <b style="color:var(--ink)">ICE emergency card</b> — contacts, allergies and medications, stored only on this phone — and <b style="color:var(--ink)">pinning</b> your go-to situations to the top of this screen. No subscription, no ads, ever.</span>
+      <span class="ct">Everything that saves — included</span>
+      <span class="cd">Every emergency guide and first aid topic in full — all 13 situations, every step — plus the compression metronome, the scenario trainer and the cert mini-log. Help in an emergency is never behind a paywall.</span>
+      <span class="ct" style="margin-top:16px">Also included</span>
+      <span class="cd">Your <b style="color:var(--ink)">ICE emergency card</b> — contacts, allergies and medications, stored only on this phone — and <b style="color:var(--ink)">pinning</b> your go-to situations to the top of this screen. No subscription, no ads, ever.</span>
       <button class="btn-next" id="home-gopro" style="width:100%;padding:15px;border-radius:13px;font-size:16px;margin-top:14px">See Pocket Rescue Pro</button>
     </div>
 
@@ -408,8 +408,8 @@ textarea{width:100%;padding:14px;border-radius:12px;background:var(--s2);border:
     <button class="btn-ghost" id="set-clear">Erase my certs data</button>
     <div class="sec-t">Pocket Rescue Pro</div>
     <button class="card" id="about-gopro">
-      <span class="ct" id="about-pro-title">Free version<span class="go">›</span></span>
-      <span class="cd" id="about-pro-sub">Pro adds your ICE emergency card and pinning — $0.99 one time. Every guide stays free.</span>
+      <span class="ct" id="about-pro-title">Everything is included<span class="go">›</span></span>
+      <span class="cd" id="about-pro-sub">ICE card and pinning are on. Tap to open the Pro screen.</span>
     </button>
     <div class="sec-t">About this app</div>
     <p><b>Pocket Rescue</b> was rebuilt from a simple idea — a pocket guide to CPR and first aid, based on the American Heart Association guidelines — and rewritten from scratch to the 2025 guidelines: back blows first for choking, two-thumb or heel-of-hand infant compressions, and public-access naloxone guidance.</p>
@@ -420,30 +420,26 @@ textarea{width:100%;padding:14px;border-radius:12px;background:var(--s2);border:
   <section class="view" id="v-pro">
     <button class="btn-ghost" id="pro-back-top" style="margin:0 0 14px">‹ Back</button>
     <div class="kicker">Pocket Rescue Pro</div>
-    <p class="lede">One payment. Yours forever. <b>Every guide stays free</b> — Pro is two convenience extras, never anything life-saving.</p>
+    <p class="lede">This is the full edition. <b>Everything is included</b> — every guide, and every extra below. No in-app purchases, nothing held back.</p>
     <div class="card" style="cursor:default">
-      <span class="ct" id="pro-state-title">Free version</span>
-      <span class="cd" id="pro-state-sub">All 13 guides and topics are fully free. Pro adds the ICE emergency card and pinning.</span>
+      <span class="ct" id="pro-state-title">Everything is included</span>
+      <span class="cd" id="pro-state-sub">The ICE emergency card and pinning are included, along with every guide and topic.</span>
     </div>
     <div class="card" style="cursor:default">
-      <span class="ct">What Pro adds</span>
+      <span class="ct">What's included</span>
       <ul class="feat">
         <li><b>ICE emergency card</b> — your emergency contacts, allergies, medications and conditions on one screen, one tap from the Emergency home. Stored only on this phone.</li>
         <li><b>Pinning</b> — pin the situations you want at the top of the Emergency screen: a parent pins Infant CPR, a coach pins Heat Emergencies.</li>
       </ul>
-      <span class="ct" style="margin-top:16px">What Pro never changes</span>
+      <span class="ct" style="margin-top:16px">Always true</span>
       <ul class="feat">
-        <li>All 13 emergency guides &amp; first aid topics — every step — stay free, forever.</li>
-        <li>The metronome, the scenario trainer and the cert mini-log stay free.</li>
+        <li>All 13 emergency guides &amp; first aid topics — every step — are included in full.</li>
+        <li>The metronome, the scenario trainer and the cert mini-log are included.</li>
         <li>No account, no subscription, no ads. The CALL 911 strip is never gated.</li>
       </ul>
-      <div style="font-family:'Sora';font-size:24px;font-weight:700;margin-top:14px">$0.99 <small style="font-size:13px;color:var(--mut);font-family:'Inter';font-weight:600">· one time · no subscription · no ads</small></div>
-      <button class="btn-next" id="btn-buy" style="width:100%;padding:17px;border-radius:14px;font-size:16px;margin-top:12px">Unlock Pro — $0.99</button>
-      <button class="btn-ghost" id="btn-buy-restore" style="margin-top:8px">Restore a past purchase</button>
-      <p id="pro-billing-status" style="margin-top:10px;font-size:13px;color:var(--mut);min-height:16px"></p>
     </div>
     <button class="btn-next" id="pro-ice-open" style="display:none;width:100%;padding:17px;border-radius:14px;font-size:16px">Open your ICE card</button>
-    <button class="btn-ghost" id="pro-back">Not now</button>
+    <button class="btn-ghost" id="pro-back">Back</button>
   </section>
 
   <!-- ============ ICE CARD (v1.2, Pro) ============ -->
@@ -986,42 +982,22 @@ $("#set-clear").onclick=()=>{ if(!confirm("Erase all saved certs from this devic
 $("#x-crs").onclick=()=>toast("Search “Code Rescue Sim” on App Store — by Mergify Studios");
 
 
-/* ================= PRO / BILLING / PROMO (v1.2, PROMO-STANDARD) =================
-   Entitlement = Play purchase (LSPRO) OR promo grant (LSPROMO), independent:
-   a purchase-restore never touches the promo flag, and a promo grant is
-   never removed by billing state. ALL 13 guides/topics stay FREE in full —
-   Pro is the ICE card + pinning only. */
+/* ================= PRO — FULL EDITION (2026-12-17) =================
+   $0.99 paid-upfront edition: everything is included. isPro is pinned true;
+   no purchase, restore, or promo flow exists in this build. */
 const LSPRO='pocketrescue_pro_purchase', LSPROMO='pocketrescue_pro_promo', LSPGUARD='pocketrescue_promo_guard';
 let isPro=false, promoPro=false, proFrom="home";
 function purchaseOwned(){ try{ return localStorage.getItem(LSPRO)==='1'; }catch(e){ return false; } }
-function refreshPro(){ promoPro=false; promoPro=false; isPro=purchaseOwned()||promoPro; }
+function refreshPro(){ promoPro=false; isPro=true; }
 function renderProState(){
   refreshPro();
   const stateT=$("#pro-state-title"), stateS=$("#pro-state-sub");
-  if(isPro && promoPro && !purchaseOwned()){
-    stateT.textContent='Pro — promo code';
-    stateS.textContent='Turned on by a promo code on this device — ICE card and pinning are yours. Thank you.';
-    $("#about-pro-title").innerHTML='Pro — promo code<span class="go">›</span>';
-    $("#about-pro-sub").textContent='ICE card and pinning are on. Tap to open the Pro screen.';
-  } else if(isPro){
-    stateT.textContent='Pro is on';
-    stateS.textContent='ICE card and pinning are yours. Thank you.';
-    $("#about-pro-title").innerHTML='Pro is on<span class="go">›</span>';
-    $("#about-pro-sub").textContent='ICE card and pinning are on. Tap to open the Pro screen.';
-  } else {
-    stateT.textContent='Free version';
-    stateS.textContent='All 13 guides and topics are fully free. Pro adds the ICE emergency card and pinning.';
-    $("#about-pro-title").innerHTML='Free version<span class="go">›</span>';
-    $("#about-pro-sub").textContent='Pro adds your ICE emergency card and pinning — $0.99 one time. Every guide stays free.';
-  }
-  $("#btn-buy").style.display=isPro?'none':'block';
-  $("#btn-buy-restore").style.display=isPro?'none':'block';
-  
-  
-  $("#pro-ice-open").style.display=isPro?'block':'none';
-  $("#ice-open-sub").textContent=isPro
-    ? 'Your emergency contacts, allergies and medications on one screen for responders — stored only on this phone. Tap to open your card.'
-    : 'Your emergency contacts, allergies and medications on one screen for responders — stored only on this phone. A Pro extra.';
+  stateT.textContent='Everything is included';
+  stateS.textContent='The ICE emergency card and pinning are included, along with every guide.';
+  $("#about-pro-title").innerHTML='Everything is included<span class="go">›</span>';
+  $("#about-pro-sub").textContent='ICE card and pinning are on. Tap to open the Pro screen.';
+  $("#pro-ice-open").style.display='block';
+  $("#ice-open-sub").textContent='Your emergency contacts, allergies and medications on one screen for responders — stored only on this phone. Tap to open your card.';
 }
 /* ---------- promo codes: salted SHA-256 hashes only in shipped bytes ---------- */
 const PROMO_SALT='pocketrescue/promo/v1';
@@ -1075,45 +1051,8 @@ function sha256hex(ascii){
   return H.map(x => ('0000000' + (x >>> 0).toString(16)).slice(-8)).join('');
 }
 
-/* ---------- billing glue (BillingBridge, Play Billing 8.3.0) ---------- */
-function billingLine(txt){ const el=$("#pro-billing-status"); if(el)el.textContent=txt; }
-let billingSeq=0;
-function buyPro(){
-  if(isPro){ toast('Pro is already on'); return; }
-  if(window.BillingBridge&&BillingBridge.buy){
-    billingLine('Opening App Store checkout…');
-    const seq=billingSeq;
-    setTimeout(()=>{ if(billingSeq===seq&&!isPro) billingLine("App Store didn't respond — nothing was charged. Check your connection, or use Restore if you already bought Pro."); },7000);
-    BillingBridge.buy();
-  } else {
-    billingLine("App Store billing isn't available in this preview — nothing was charged.");
-    toast('Billing unavailable here — nothing charged');
-  }
-}
-function restorePurchase(){
-  if(window.BillingBridge&&BillingBridge.restore){
-    billingLine('Checking App Store for a past purchase…');
-    const seq=billingSeq;
-    setTimeout(()=>{ if(billingSeq===seq&&!isPro) billingLine("App Store didn't respond — nothing was changed."); },8000);
-    BillingBridge.restore();
-  } else billingLine("App Store billing isn't available in this preview.");
-}
-window.__onBilling=function(json){
-  try{
-    const b=(typeof json==='string')?JSON.parse(json):json;
-    if(!b)return;
-    billingSeq++;
-    if(b.owned){ try{ localStorage.setItem(LSPRO,'1'); }catch(e){} billingLine('Pro is active on this device.'); }
-    else if(b.status==='ready'){ billingLine('App Store is ready'+(b.price?' — Pro is '+b.price+', one time.':'.')); }
-    else if(b.status==='unavailable'){ billingLine('App Store billing is unavailable on this device right now.'); }
-    else if(b.status==='connecting'){ billingLine('Connecting to App Store…'); }
-    if(b.debug&&b.status!=='ready'&&!b.owned) billingLine('App Store billing: '+b.status+' ('+b.debug+')');
-    renderProState();
-  }catch(e){}
-};
+window.__onBilling=function(){};
 window.__onNativeResume=function(){ /* entitlement is localStorage-backed; billing pushes fresh state itself */ };
-$("#btn-buy").onclick=buyPro;
-$("#btn-buy-restore").onclick=restorePurchase;
 function openPro(from){ proFrom=from||curView; renderProState(); showView("pro"); }
 $("#home-gopro").onclick=()=>openPro("home");
 $("#about-gopro").onclick=()=>openPro("about");
